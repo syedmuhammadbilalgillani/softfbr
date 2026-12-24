@@ -1,6 +1,8 @@
 import { disclaimer, faqs, features, plans, rupees, steps } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export function GET() {
   const body = `# ${SITE.name}
 
