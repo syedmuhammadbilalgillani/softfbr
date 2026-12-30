@@ -14,6 +14,8 @@ export const metadata: Metadata = {
   title: `${SITE.title} | ${SITE.name}`,
   description: SITE.description,
   alternates: { canonical: "/" },
+  // Google Search Console ownership proof; removing it un-verifies the property.
+  verification: { google: "cuxY64PBP7w2ULp4IWaL_AHAHuSWyshPQJPZYZF_na4" },
   openGraph: {
     type: "website",
     locale: "en_PK",
